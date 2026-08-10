@@ -1,0 +1,5 @@
+sanitize-html@1.4.2 — 11 total (11 Medium)
+tar@6.2.1 — 11 total (6 Medium, 5 High)
+lodash@2.4.2 — 9 total (3 Medium, 6 High)
+jsonwebtoken@0.1.0 — 8 total (6 Medium, 2 High)
+multer@1.4.5-lts.2 — 8 total (7 High, 1 Critical)
