@@ -26,9 +26,9 @@ def group_findings(filename, pattern):
             severity = parts[0].strip() # Get the severity string
             severity_type = severity.split(pattern) # extraction of the severity in the pattern
             words = severity_type[0].split()
-            print(words[:-1])
+            #print(words[:-1])
             vulnerability_name = " ".join(words [1:-1])
-            print(vulnerability_name)
+            #print(vulnerability_name)
             severity_word = words[-1].strip("[") # Getting just the words
             # Check if this is the first time seeing this package
             if package not in findings:
@@ -36,8 +36,11 @@ def group_findings(filename, pattern):
                 findings[package] = {} # Add package in findings
             findings[package][severity_word] = findings[package].get(severity_word, 0) + 1 # Count this severity for this package, starting at 0 if new
 
+            # Highest Severity in Snyk
             if severity_word == "Critical":
                 critical_findings.append((package, vulnerability_name))
+
+
             # Read right to left:
 
                 #   findings[package] → get package's inner dictionary
