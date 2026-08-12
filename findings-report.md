@@ -8,11 +8,12 @@ Unlike the dependency-level findings from Software Composition Analysis (SCA), S
 
 Dynamic Application Security Testing (DAST) testing with OWASP ZAP found no Critical or actively exploitable findings, a meaningfully different result from SCA and SAST. Every result was a lower-severity hardening gap, most notably Cross-Origin-Embedder-Policy headers missing across 10 endpoints, the single most common finding in this scan. Because this gap appears consistently across nearly every response rather than on isolated pages, it points to a missing configuration at the application or reverse-proxy level rather than a per-endpoint fix.
 
+Configuration review with Checkov surfaced this assessment's most concerning finding: 16 likely hardcoded secrets (Base64 high-entropy strings) embedded across `data/static/users.yml` and the project's translation files, present in both source and built output. Separately, 11 of the project's 12 GitHub Actions workflow files grant broader `write-all` permissions than necessary, a configuration gap that is systemic rather than isolated to any single file. Both findings point to the same underlying pattern: this project's build and CI/CD configuration, not just its application code or dependencies, needs direct remediation.
 ## The tool I created
 
 I wrote a set of Python scripts to parse raw scan output automatically instead of reading hundreds of findings by eye. Each tool's output format differs, Snyk's is plain text, SonarCloud's is JSON, so each has its own parser (group_snyk_findings.py, group_sonarcloud_findings.py), but all of them return the same data shape: findings grouped by location (package or file), grouped by vulnerability type, and a separate list of Critical/Blocker-severity findings. Because the output shape is consistent, one shared formatting module (report.py) displays results from any tool without modification. This structure made it possible to catch patterns, like the ReDoS cluster above, that would be invisible reading 85+ raw lines one at a time, and to extend the analysis to new tools without rewriting the reporting logic.
 
-*(This summary will be revised once DAST configuration findings are added.)*
+*(This report reflects a complete assessment across SCA, SAST, DAST, and configuration review)*
 
 ## Scope & Methodology
 
@@ -23,7 +24,7 @@ Juice Shop (forked to a personal GitHub account) was assessed using four categor
 | SCA (Software Composition Analysis) | Snyk | Scans third-party dependencies for known vulnerabilities |
 | SAST (Static Application Security Testing) | SonarCloud | Scans source code statically, without running the app, to find bugs |
 | DAST (Dynamic Application Security Testing) | OWASP ZAP | Attacking the running app from outside, sending real requests to find vulnerabilities, without ever looking at the source code. |
-| Configuration Review | Checkov | *(pending)* |
+| Configuration Review | Checkov | Looks at Dockerfiles and configuration for risky settings separate from the code itself|
 
 ## Findings
 
@@ -120,8 +121,42 @@ No FAIL-NEW findings were reported in this scan.
 
 ### D. Configuration Review — Checkov
 
-*(to be added)*
+Unlike the previous three tools, Checkov has no built-in severity levels, only PASSED or FAILED per check. To keep this section meaningful for a security assessment, findings in the Secrets category were treated as this report's Critical equivalent, since exposed credentials carry objectively severe real-world impact regardless of how the tool itself labels them.
+
+**Critical Severity**
+
+16 likely hardcoded secrets (Base64 High Entropy Strings) were detected, concentrated in two locations:
+
+| File | Occurrences | Notes |
+| :---- | :---- | :---- |
+| data/static/users.yml | 4 | Four distinct high-entropy strings across the file |
+| frontend translation files (i18n) | 12 | Same pattern repeated across 6 languages, in both /src and /dist copies |
+
+**Pattern-level Observation**
+
+| Pattern | Occurrences | Affected Files |
+| :---- | :---- | :---- |
+| Base64 High Entropy String | 16 | data/static/users.yml, frontend i18n translation files |
+| GitHub Actions top-level permissions set to write-all | 12 | 11 separate workflow files under .github/workflows |
+| Missing HEALTHCHECK instruction | 2 | Dockerfile, test/smoke/Dockerfile |
+| Non-unique FROM alias in multistage build | 1 | Dockerfile |
+
+**Assessment**: The Base64 high-entropy findings are the most urgent, unlike the other tools' findings, these point to what appear to be actual embedded secrets rather than theoretical weaknesses, and their presence in both `/src` and `/dist` copies of the same translation files suggests the secret (if real) is baked into every build artifact, not just the source. The `write-all` permissions finding, repeated across 11 of the project's workflow files, is a systemic CI/CD configuration gap: every workflow inherits broader permissions than most jobs likely need, a single shared permissions template applied project-wide would resolve this more efficiently than editing each file individually.
 
 ## Recommendations
 
-*(to be added once all four categories are complete)*
+Prioritized by urgency, based on findings across all four assessment categories:
+
+1. **Rotate and remove exposed secrets immediately.** The 16 Base64 high-entropy strings found in `data/static/users.yml` and the translation files are the most urgent finding in this report. If real, they should be rotated and removed from both source and build output, then loaded via environment variables or a secrets manager instead.
+
+2. **Fix the traced code injection vulnerability in `lib/xml.ts`.** This is the only Blocker-severity SAST finding, and SonarCloud traced a concrete data flow from user-controlled input to unsafe dynamic execution, not a theoretical risk.
+
+3. **Replace or remove `marsdb@0.6.11`.** This is the only Critical SCA finding with no available patch. Since it cannot be upgraded, it should be replaced with a maintained alternative or removed if unused.
+
+4. **Standardize GitHub Actions workflow permissions.** 11 of 12 workflow files grant `write-all` by default. A single shared permissions template, scoped to only what each job needs, would close this gap project-wide rather than requiring 11 individual edits.
+
+5. **Address the ReDoS pattern across dependencies.** Regular Expression Denial of Service findings span 5 unrelated packages, suggesting a gap in how regex-handling dependencies are vetted before adoption, worth adding to dependency review criteria going forward.
+
+6. **Set security headers at the infrastructure level.** The most common DAST finding, missing Cross-Origin-Embedder-Policy headers, appeared on nearly every endpoint. A single reverse-proxy or application-level configuration change would resolve this across the board rather than per-endpoint.
+
+7. **Pin dependency versions in CI/CD pipelines.** 9 SAST findings flagged unpinned dependency versions across GitHub Actions workflows and the Dockerfile, a supply-chain risk worth closing alongside the permissions fix above.
