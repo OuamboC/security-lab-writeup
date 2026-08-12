@@ -1,1 +1,2840 @@
-{"total":626,"p":1,"ps":50,"paging":{"pageIndex":1,"pageSize":50,"total":626},"effortTotal":8241,"debtTotal":8241,"issues":[{"key":"AZ-JmxvxEZKddb6rXRDs","rule":"text:S8564","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/package.json","project":"OuamboC_juice-shop","flows":[],"status":"OPEN","message":"Dependency versions are not predictable if the lock file (package-lock.json, npm-shrinkwrap.json, bun.lock, pnpm-lock.yaml or yarn.lock) is missing.","effort":"5min","debt":"5min","tags":[],"creationDate":"2026-06-23T22:37:28+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyQXEZKddb6rXRJu","rule":"text:S8564","severity":"MAJOR","component":"OuamboC_juice-shop:package.json","project":"OuamboC_juice-shop","flows":[],"status":"OPEN","message":"Dependency versions are not predictable if the lock file (package-lock.json, npm-shrinkwrap.json, bun.lock, pnpm-lock.yaml or yarn.lock) is missing.","effort":"5min","debt":"5min","tags":[],"creationDate":"2026-06-23T22:37:28+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx8KEZKddb6rXRGe","rule":"typescript:S5332","severity":"MINOR","component":"OuamboC_juice-shop:data/datacreator.ts","project":"OuamboC_juice-shop","line":86,"hash":"3a03347bac59fe81991dc3dda486579f","textRange":{"startLine":86,"endLine":86,"startOffset":38,"endOffset":70},"flows":[],"status":"OPEN","message":"Using http protocol is insecure. Use https instead.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-06-22T07:10:00+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"LOW"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx8KEZKddb6rXRGg","rule":"typescript:S5332","severity":"MINOR","component":"OuamboC_juice-shop:data/datacreator.ts","project":"OuamboC_juice-shop","line":173,"hash":"2e1ef6dc20616376379913496f20a655","textRange":{"startLine":173,"endLine":173,"startOffset":19,"endOffset":51},"flows":[],"status":"OPEN","message":"Using http protocol is insecure. Use https instead.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-06-22T07:10:00+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"LOW"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxv3EZKddb6rXRDt","rule":"typescript:S5914","severity":"MAJOR","component":"OuamboC_juice-shop:test/server/order.unit.test.ts","project":"OuamboC_juice-shop","line":253,"hash":"05fbe57c29e2c56b5e85256af5593a0a","textRange":{"startLine":253,"endLine":253,"startOffset":14,"endOffset":18},"flows":[],"status":"OPEN","message":"Replace this assertion; it always succeeds.","effort":"5min","debt":"5min","tags":["bun","chai","confusing","cypress","jasmine","jest","node","playwright","suspicious","tests","vitest"],"creationDate":"2026-06-16T08:18:41+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"LOGICAL","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx-aEZKddb6rXRG_","rule":"typescript:S4624","severity":"MAJOR","component":"OuamboC_juice-shop:lib/scripts/lintConfig.ts","project":"OuamboC_juice-shop","line":33,"hash":"dc756cf037c715fcac1415ad830b1fa4","textRange":{"startLine":33,"endLine":33,"startOffset":47,"endOffset":66},"flows":[],"status":"OPEN","message":"Refactor this code to not use nested template literals.","effort":"10min","debt":"10min","tags":["brain-overload","confusing","editable-source","es2015"],"creationDate":"2026-06-12T20:51:11+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CLEAR","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx8gEZKddb6rXRGt","rule":"typescript:S4624","severity":"MAJOR","component":"OuamboC_juice-shop:lib/startup/validateConfig.ts","project":"OuamboC_juice-shop","line":60,"hash":"971bdce40910b4528856ff03596f215e","textRange":{"startLine":60,"endLine":60,"startOffset":40,"endOffset":59},"flows":[],"status":"OPEN","message":"Refactor this code to not use nested template literals.","effort":"10min","debt":"10min","tags":["brain-overload","confusing","editable-source","es2015"],"creationDate":"2026-06-12T19:47:01+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CLEAR","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxo_EZKddb6rXRDH","rule":"Web:InputWithoutLabelCheck","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/src/app/contact/contact.component.html","project":"OuamboC_juice-shop","line":40,"hash":"24f5df6776361c09b1d7c04e2da6032b","textRange":{"startLine":40,"endLine":40,"startOffset":12,"endOffset":97},"flows":[],"status":"OPEN","message":"Add an \"id\" attribute to this input field and associate it with a label.","effort":"5min","debt":"5min","tags":["accessibility","wcag2-a"],"creationDate":"2026-06-12T19:46:20+0000","updateDate":"2026-07-22T11:32:22+0000","type":"BUG","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"RELIABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxo_EZKddb6rXRDK","rule":"Web:S7927","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/src/app/contact/contact.component.html","project":"OuamboC_juice-shop","line":65,"hash":"d394cf8933f8a9f1a1b3d1f4496a9864","textRange":{"startLine":65,"endLine":67,"startOffset":4,"endOffset":45},"flows":[],"status":"OPEN","message":"The accessible name should be part of the visible label.","effort":"5min","debt":"5min","tags":["a11y","accessibility","usability","wcag"],"creationDate":"2026-06-12T19:46:20+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CLEAR","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"HIGH"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxd5EZKddb6rXRBv","rule":"Web:S7927","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/src/app/login/login.component.html","project":"OuamboC_juice-shop","line":88,"hash":"a6c75f4f469078d48916a89069b24c02","textRange":{"startLine":88,"endLine":93,"startOffset":8,"endOffset":9},"flows":[],"status":"OPEN","message":"The accessible name should be part of the visible label.","effort":"5min","debt":"5min","tags":["a11y","accessibility","usability","wcag"],"creationDate":"2026-06-12T19:46:20+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CLEAR","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"HIGH"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx8gEZKddb6rXRGu","rule":"typescript:S6582","severity":"MINOR","component":"OuamboC_juice-shop:lib/startup/validateConfig.ts","project":"OuamboC_juice-shop","line":95,"hash":"91f0a58d5bae3e94e0bfbaffe1813c54","textRange":{"startLine":95,"endLine":95,"startOffset":8,"endOffset":26},"flows":[],"status":"OPEN","message":"Prefer using an optional chain expression instead, as it\u0027s more concise and easier to read.","effort":"5min","debt":"5min","tags":["editable-source","type-dependent"],"creationDate":"2026-06-12T18:04:25+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CLEAR","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"LOW"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxv_EZKddb6rXRDu","rule":"typescript:S2699","severity":"BLOCKER","component":"OuamboC_juice-shop:test/server/accuracy.unit.test.ts","project":"OuamboC_juice-shop","line":62,"hash":"8ebbcfffdbc7f9e77544343453f07b2c","textRange":{"startLine":62,"endLine":62,"startOffset":7,"endOffset":9},"flows":[],"status":"OPEN","message":"Add at least one assertion to this test case.","effort":"10min","debt":"10min","tags":["chai","cypress","editable-source","jasmine","jest","mocha","node","playwright","sinon","supertest","tests","type-dependent","vitest"],"creationDate":"2026-06-12T14:37:28+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"TESTED","cleanCodeAttributeCategory":"ADAPTABLE","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyTeEZKddb6rXRKJ","rule":"docker:S6505","severity":"MAJOR","component":"OuamboC_juice-shop:Dockerfile","project":"OuamboC_juice-shop","line":5,"hash":"253f5808f513743e4a1d33784440d0c8","textRange":{"startLine":5,"endLine":5,"startOffset":4,"endOffset":15},"flows":[],"status":"OPEN","message":"Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-06-12T10:33:30+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyTeEZKddb6rXRKK","rule":"docker:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:Dockerfile","project":"OuamboC_juice-shop","line":5,"hash":"253f5808f513743e4a1d33784440d0c8","textRange":{"startLine":5,"endLine":5,"startOffset":4,"endOffset":15},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-06-12T10:33:30+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmxknEZKddb6rXRCk","rule":"typescript:S5976","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts","project":"OuamboC_juice-shop","line":385,"hash":"03655087eb51dca8edf37ebc7e6b323b","textRange":{"startLine":385,"endLine":385,"startOffset":11,"endOffset":72},"flows":[{"locations":[{"component":"OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts","textRange":{"startLine":387,"endLine":387,"startOffset":44,"endOffset":50},"msg":"Value to parameterize"}]},{"locations":[{"component":"OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts","textRange":{"startLine":389,"endLine":389,"startOffset":73,"endOffset":74},"msg":"Value to parameterize"}]},{"locations":[{"component":"OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts","textRange":{"startLine":392,"endLine":392,"startOffset":11,"endOffset":52},"msg":"Related test"}]},{"locations":[{"component":"OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts","textRange":{"startLine":399,"endLine":399,"startOffset":11,"endOffset":49},"msg":"Related test"}]}],"status":"OPEN","message":"Replace these 3 tests with a single Parameterized one.","effort":"10min","debt":"10min","tags":["bad-practice","clumsy","jest","playwright","tests","vitest"],"creationDate":"2026-06-09T13:57:00+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyTeEZKddb6rXRKH","rule":"docker:S6505","severity":"MAJOR","component":"OuamboC_juice-shop:Dockerfile","project":"OuamboC_juice-shop","line":4,"hash":"93642e6c339404c69c71f1fe872f0d72","textRange":{"startLine":4,"endLine":4,"startOffset":4,"endOffset":15},"flows":[],"status":"OPEN","message":"Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-06-05T12:44:04+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyTeEZKddb6rXRKI","rule":"docker:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:Dockerfile","project":"OuamboC_juice-shop","line":4,"hash":"93642e6c339404c69c71f1fe872f0d72","textRange":{"startLine":4,"endLine":4,"startOffset":4,"endOffset":36},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-06-05T12:44:04+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx-QEZKddb6rXRG8","rule":"typescript:S6606","severity":"MINOR","component":"OuamboC_juice-shop:lib/xml.ts","project":"OuamboC_juice-shop","line":16,"hash":"fdd5ff53e1a7fc7fc7e3ba76a4455ea7","textRange":{"startLine":16,"endLine":25,"startOffset":2,"endOffset":3},"flows":[],"status":"OPEN","message":"Prefer using nullish coalescing operator (`??\u003d`) instead of an assignment expression, as it is simpler to read.","effort":"5min","debt":"5min","tags":["es2020","nullish-coalescing","type-dependent"],"creationDate":"2026-06-05T12:09:40+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"LOW"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx-QEZKddb6rXRG-","rule":"tssecurity:S5334","severity":"BLOCKER","component":"OuamboC_juice-shop:lib/xml.ts","project":"OuamboC_juice-shop","line":38,"hash":"a145e57bd515fd18c9306c5f619e9e13","textRange":{"startLine":38,"endLine":38,"startOffset":20,"endOffset":32},"flows":[{"locations":[{"component":"OuamboC_juice-shop:lib/xml.ts","textRange":{"startLine":38,"endLine":38,"startOffset":20,"endOffset":32},"msg":"Sink: this invocation is not safe; a malicious value can be used as argument"},{"component":"OuamboC_juice-shop:lib/xml.ts","textRange":{"startLine":36,"endLine":36,"startOffset":29,"endOffset":33},"msg":"A malicious value can be assigned to field ‘data’"},{"component":"OuamboC_juice-shop:lib/xml.ts","textRange":{"startLine":36,"endLine":36,"startOffset":29,"endOffset":33},"msg":"A malicious value was previously assigned to field ‘data’"},{"component":"OuamboC_juice-shop:lib/xml.ts","textRange":{"startLine":33,"endLine":33,"startOffset":38,"endOffset":50},"msg":"A malicious value can be assigned to field ‘data’"},{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":76,"endLine":76,"startOffset":32,"endOffset":46},"msg":"Function call: Control is passed to this function, which is on the path to a security sink"},{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":76,"endLine":76,"startOffset":47,"endOffset":51},"msg":"A malicious value was previously assigned to field ‘data’"},{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":74,"endLine":74,"startOffset":12,"endOffset":16},"msg":"A malicious value can be assigned to field ‘data’"},{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":74,"endLine":74,"startOffset":24,"endOffset":30},"msg":"A malicious value was previously assigned to field ‘buffer’"},{"component":"OuamboC_juice-shop:server.ts","textRange":{"startLine":309,"endLine":309,"startOffset":6,"endOffset":10},"msg":"Source: a user can craft an HTTP request with malicious content"}]}],"status":"OPEN","message":"Change this code to not dynamically execute code influenced by user-controlled data.","effort":"30min","debt":"30min","tags":["cwe"],"creationDate":"2026-06-05T12:09:40+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx-QEZKddb6rXRG9","rule":"typescript:S1523","severity":"CRITICAL","component":"OuamboC_juice-shop:lib/xml.ts","project":"OuamboC_juice-shop","line":38,"hash":"a145e57bd515fd18c9306c5f619e9e13","textRange":{"startLine":38,"endLine":38,"startOffset":17,"endOffset":32},"flows":[],"status":"OPEN","message":"Make sure that this dynamic injection or execution of code is safe.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-06-05T12:09:40+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"HIGH"},{"softwareQuality":"MAINTAINABILITY","severity":"LOW"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyIZEZKddb6rXRIv","rule":"typescript:S3776","severity":"CRITICAL","component":"OuamboC_juice-shop:routes/fileUpload.ts","project":"OuamboC_juice-shop","line":70,"hash":"ae9b7619782275285c1f19cd11b60404","textRange":{"startLine":70,"endLine":70,"startOffset":15,"endOffset":30},"flows":[{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":71,"endLine":71,"startOffset":2,"endOffset":4},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":73,"endLine":73,"startOffset":4,"endOffset":6},"msg":"+2 (incl. 1 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":93,"endLine":93,"startOffset":6,"endOffset":10},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":73,"endLine":73,"startOffset":31,"endOffset":32},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":80,"endLine":80,"startOffset":8,"endOffset":13},"msg":"+3 (incl. 2 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":81,"endLine":81,"startOffset":50,"endOffset":51},"msg":"+4 (incl. 3 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":82,"endLine":82,"startOffset":8,"endOffset":10},"msg":"+4 (incl. 3 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":88,"endLine":88,"startOffset":10,"endOffset":14},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/fileUpload.ts","textRange":{"startLine":83,"endLine":83,"startOffset":10,"endOffset":12},"msg":"+5 (incl. 4 for nesting)"}]}],"status":"OPEN","message":"Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.","effort":"12min","debt":"12min","tags":["brain-overload","editable-source"],"creationDate":"2026-06-05T12:09:40+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"FOCUSED","cleanCodeAttributeCategory":"ADAPTABLE","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"HIGH"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEPEZKddb6rXRH1","rule":"githubactions:S7637","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/image_actions.yml","project":"OuamboC_juice-shop","line":33,"hash":"6cb85a81a2271b38531d8e495d8d7e91","textRange":{"startLine":33,"endLine":33,"startOffset":14,"endOffset":43},"flows":[],"status":"OPEN","message":"Use full commit SHA hash for this dependency.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-06-05T07:23:05+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"HIGH"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEPEZKddb6rXRH2","rule":"githubactions:S7637","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/image_actions.yml","project":"OuamboC_juice-shop","line":42,"hash":"619ade11fe2e4bd447a5574e184780ce","textRange":{"startLine":42,"endLine":42,"startOffset":14,"endOffset":48},"flows":[],"status":"OPEN","message":"Use full commit SHA hash for this dependency.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-06-05T07:23:05+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"HIGH"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmxysEZKddb6rXREJ","rule":"typescript:S2699","severity":"BLOCKER","component":"OuamboC_juice-shop:test/cypress/e2e/chatbot.spec.ts","project":"OuamboC_juice-shop","line":11,"hash":"90716db1a53236a7874d5e2b67f5205f","textRange":{"startLine":11,"endLine":11,"startOffset":2,"endOffset":4},"flows":[],"status":"OPEN","message":"Add at least one assertion to this test case.","effort":"10min","debt":"10min","tags":["chai","cypress","editable-source","jasmine","jest","mocha","node","playwright","sinon","supertest","tests","type-dependent","vitest"],"creationDate":"2026-06-04T20:30:53+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"TESTED","cleanCodeAttributeCategory":"ADAPTABLE","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyB2EZKddb6rXRHT","rule":"typescript:S7737","severity":"MINOR","component":"OuamboC_juice-shop:lib/utils.ts","project":"OuamboC_juice-shop","line":153,"hash":"627e947d995974954f52e5a77b9804da","textRange":{"startLine":153,"endLine":157,"startOffset":2,"endOffset":3},"flows":[],"status":"OPEN","message":"Do not use an object literal as default for parameter `isEnvironmentFunctions`.","effort":"5min","debt":"5min","tags":["confusing","editable-source","pitfall"],"creationDate":"2026-05-31T20:03:58+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CLEAR","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"},{"softwareQuality":"RELIABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyJmEZKddb6rXRJC","rule":"typescript:S3776","severity":"CRITICAL","component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","project":"OuamboC_juice-shop","line":70,"hash":"4503c3827be617f9c1c0c21867180d9b","textRange":{"startLine":70,"endLine":70,"startOffset":162,"endOffset":164},"flows":[{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":75,"endLine":75,"startOffset":4,"endOffset":6},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":79,"endLine":79,"startOffset":4,"endOffset":9},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":89,"endLine":89,"startOffset":2,"endOffset":4},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":91,"endLine":91,"startOffset":4,"endOffset":6},"msg":"+2 (incl. 1 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":92,"endLine":92,"startOffset":6,"endOffset":8},"msg":"+3 (incl. 2 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":98,"endLine":98,"startOffset":8,"endOffset":12},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":93,"endLine":93,"startOffset":8,"endOffset":10},"msg":"+4 (incl. 3 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":95,"endLine":95,"startOffset":10,"endOffset":14},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":100,"endLine":100,"startOffset":8,"endOffset":10},"msg":"+4 (incl. 3 for nesting)"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":104,"endLine":104,"startOffset":2,"endOffset":4},"msg":"+1"}]},{"locations":[{"component":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","textRange":{"startLine":109,"endLine":109,"startOffset":4,"endOffset":8},"msg":"+1"}]}],"status":"OPEN","message":"Refactor this function to reduce its Cognitive Complexity from 20 to the 15 allowed.","effort":"10min","debt":"10min","tags":["brain-overload","editable-source"],"creationDate":"2026-05-31T15:46:05+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"FOCUSED","cleanCodeAttributeCategory":"ADAPTABLE","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"HIGH"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmxwDEZKddb6rXRDv","rule":"typescript:S2699","severity":"BLOCKER","component":"OuamboC_juice-shop:test/server/webhook.unit.test.ts","project":"OuamboC_juice-shop","line":37,"hash":"736714d1aa026bdf6624ab1256ddff5e","textRange":{"startLine":37,"endLine":37,"startOffset":9,"endOffset":11},"flows":[],"status":"OPEN","message":"Add at least one assertion to this test case.","effort":"10min","debt":"10min","tags":["chai","cypress","editable-source","jasmine","jest","mocha","node","playwright","sinon","supertest","tests","type-dependent","vitest"],"creationDate":"2026-05-26T09:20:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"TESTED","cleanCodeAttributeCategory":"ADAPTABLE","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmxGhEZKddb6rXRAt","rule":"Web:MouseEventWithoutKeyboardEquivalentCheck","severity":"MINOR","component":"OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.html","project":"OuamboC_juice-shop","line":9,"hash":"e22df83817562a2e6b500336d849c4aa","textRange":{"startLine":9,"endLine":9,"startOffset":0,"endOffset":97},"flows":[],"status":"OPEN","message":"Add a \u0027onKeyDown|onKeyUp\u0027 attribute to this \u003cdiv\u003e tag.","effort":"5min","debt":"5min","tags":["accessibility"],"creationDate":"2026-05-26T08:19:12+0000","updateDate":"2026-07-22T11:32:22+0000","type":"BUG","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"RELIABILITY","severity":"LOW"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmxGdEZKddb6rXRAs","rule":"typescript:S7059","severity":"CRITICAL","component":"OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts","project":"OuamboC_juice-shop","line":37,"hash":"c77644ccb5f6b7ce8cf65d77258d59bf","textRange":{"startLine":37,"endLine":40,"startOffset":4,"endOffset":6},"flows":[],"status":"OPEN","message":"Refactor this asynchronous operation outside of the constructor.","effort":"5min","debt":"5min","tags":["es2017","type-dependent"],"creationDate":"2026-05-26T08:19:12+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"MODULAR","cleanCodeAttributeCategory":"ADAPTABLE","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"HIGH"},{"softwareQuality":"RELIABILITY","severity":"HIGH"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyGpEZKddb6rXRIh","rule":"typescript:S7721","severity":"MAJOR","component":"OuamboC_juice-shop:routes/login.ts","project":"OuamboC_juice-shop","line":68,"hash":"d4e777017c5ee0bd2d17aa8f4ac22f0f","textRange":{"startLine":68,"endLine":68,"startOffset":2,"endOffset":37},"flows":[],"status":"OPEN","message":"Move function \u0027verifyPostLoginChallenges\u0027 to the outer scope.","effort":"5min","debt":"5min","tags":["editable-source","javascript","optimization","performance"],"creationDate":"2026-05-25T09:36:12+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"EFFICIENT","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmx8SEZKddb6rXRGq","rule":"typescript:S8786","severity":"MAJOR","component":"OuamboC_juice-shop:lib/startup/registerWebsocketEvents.ts","project":"OuamboC_juice-shop","line":46,"hash":"99c52caaf6cd81085307b998426c5566","textRange":{"startLine":46,"endLine":46,"startOffset":90,"endOffset":161},"flows":[],"status":"OPEN","message":"Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.","effort":"20min","debt":"20min","tags":["performance","regex"],"creationDate":"2026-05-19T15:12:02+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"EFFICIENT","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"RELIABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEfEZKddb6rXRH9","rule":"githubactions:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/ci.yml","project":"OuamboC_juice-shop","line":36,"hash":"454156aa2e91839cf6fbf1ac76d67606","textRange":{"startLine":36,"endLine":36,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEfEZKddb6rXRH-","rule":"githubactions:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/ci.yml","project":"OuamboC_juice-shop","line":38,"hash":"454156aa2e91839cf6fbf1ac76d67606","textRange":{"startLine":38,"endLine":38,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEfEZKddb6rXRIK","rule":"githubactions:S6505","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/ci.yml","project":"OuamboC_juice-shop","line":238,"hash":"62fb6988af49209ac2abdddc35bdc887","textRange":{"startLine":238,"endLine":238,"startOffset":13,"endOffset":24},"flows":[],"status":"OPEN","message":"Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEfEZKddb6rXRIL","rule":"githubactions:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/ci.yml","project":"OuamboC_juice-shop","line":238,"hash":"62fb6988af49209ac2abdddc35bdc887","textRange":{"startLine":238,"endLine":238,"startOffset":13,"endOffset":24},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEfEZKddb6rXRIQ","rule":"githubactions:S6505","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/ci.yml","project":"OuamboC_juice-shop","line":292,"hash":"862e6684973e97b3ef683ebf0e060068","textRange":{"startLine":292,"endLine":292,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEfEZKddb6rXRIR","rule":"githubactions:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/ci.yml","project":"OuamboC_juice-shop","line":292,"hash":"862e6684973e97b3ef683ebf0e060068","textRange":{"startLine":292,"endLine":292,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyELEZKddb6rXRHv","rule":"githubactions:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/frontend-bundle-analysis.yml","project":"OuamboC_juice-shop","line":26,"hash":"454156aa2e91839cf6fbf1ac76d67606","textRange":{"startLine":26,"endLine":26,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyELEZKddb6rXRHw","rule":"githubactions:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/frontend-bundle-analysis.yml","project":"OuamboC_juice-shop","line":31,"hash":"454156aa2e91839cf6fbf1ac76d67606","textRange":{"startLine":31,"endLine":31,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEVEZKddb6rXRH5","rule":"githubactions:S6505","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/release.yml","project":"OuamboC_juice-shop","line":55,"hash":"862e6684973e97b3ef683ebf0e060068","textRange":{"startLine":55,"endLine":55,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.","effort":"30min","debt":"30min","tags":["cwe","former-hotspot"],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"TRUSTWORTHY","cleanCodeAttributeCategory":"RESPONSIBLE","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyEVEZKddb6rXRH6","rule":"githubactions:S8543","severity":"MAJOR","component":"OuamboC_juice-shop:.github/workflows/release.yml","project":"OuamboC_juice-shop","line":55,"hash":"862e6684973e97b3ef683ebf0e060068","textRange":{"startLine":55,"endLine":55,"startOffset":10,"endOffset":21},"flows":[],"status":"OPEN","message":"Using dependencies without locking resolved versions is security-sensitive.","effort":"1h","debt":"1h","tags":[],"creationDate":"2026-04-13T11:04:48+0000","updateDate":"2026-07-22T11:32:22+0000","type":"VULNERABILITY","organization":"wenghr","cleanCodeAttribute":"COMPLETE","cleanCodeAttributeCategory":"INTENTIONAL","impacts":[{"softwareQuality":"SECURITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmxuOEZKddb6rXRDk","rule":"css:S7924","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/src/styles.scss","project":"OuamboC_juice-shop","line":683,"hash":"c280b98578b7353c78e39f6cfe57cecf","textRange":{"startLine":683,"endLine":683,"startOffset":4,"endOffset":27},"flows":[],"status":"OPEN","message":"Text does not meet the minimal contrast requirement with its background.","effort":"5min","debt":"5min","tags":["accessibility","contrast","css","wcag"],"creationDate":"2026-04-12T21:49:21+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmxuOEZKddb6rXRDl","rule":"css:S7924","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/src/styles.scss","project":"OuamboC_juice-shop","line":696,"hash":"89ad469da0ed63f452e1db0fe3ef5867","textRange":{"startLine":696,"endLine":696,"startOffset":4,"endOffset":27},"flows":[],"status":"OPEN","message":"Text does not meet the minimal contrast requirement with its background.","effort":"5min","debt":"5min","tags":["accessibility","contrast","css","wcag"],"creationDate":"2026-04-12T21:49:21+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxg6EZKddb6rXRCW","rule":"Web:InputWithoutLabelCheck","severity":"MAJOR","component":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.html","project":"OuamboC_juice-shop","line":8,"hash":"fe3f24934f9d66d6ac16e48e5468820d","textRange":{"startLine":8,"endLine":11,"startOffset":2,"endOffset":66},"flows":[],"status":"OPEN","message":"Add an \"id\" attribute to this input field and associate it with a label.","effort":"5min","debt":"5min","tags":["accessibility","wcag2-a"],"creationDate":"2026-04-08T20:44:36+0000","updateDate":"2026-07-22T11:32:22+0000","type":"BUG","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"RELIABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxg3EZKddb6rXRCR","rule":"typescript:S7652","severity":"BLOCKER","component":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts","project":"OuamboC_juice-shop","line":36,"hash":"9a726a2bb6cab03b601180e732be8c6b","textRange":{"startLine":36,"endLine":36,"startOffset":11,"endOffset":17},"flows":[],"status":"OPEN","message":"Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)","effort":"5min","debt":"5min","tags":["angular","convention"],"creationDate":"2026-04-08T20:44:36+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxg3EZKddb6rXRCS","rule":"typescript:S7652","severity":"BLOCKER","component":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts","project":"OuamboC_juice-shop","line":37,"hash":"fd73f6c2c02c02baa7f13bee69b0fd78","textRange":{"startLine":37,"endLine":37,"startOffset":11,"endOffset":18},"flows":[],"status":"OPEN","message":"Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)","effort":"5min","debt":"5min","tags":["angular","convention"],"creationDate":"2026-04-08T20:44:36+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxg3EZKddb6rXRCT","rule":"typescript:S7652","severity":"BLOCKER","component":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts","project":"OuamboC_juice-shop","line":38,"hash":"fb93cced50270f93a47d5dfecfeda2b8","textRange":{"startLine":38,"endLine":38,"startOffset":11,"endOffset":18},"flows":[],"status":"OPEN","message":"Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)","effort":"5min","debt":"5min","tags":["angular","convention"],"creationDate":"2026-04-08T20:44:36+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxg3EZKddb6rXRCU","rule":"typescript:S7652","severity":"BLOCKER","component":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts","project":"OuamboC_juice-shop","line":39,"hash":"051c5c9abd0aa897d672a5bb64f85fea","textRange":{"startLine":39,"endLine":39,"startOffset":11,"endOffset":18},"flows":[],"status":"OPEN","message":"Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)","effort":"5min","debt":"5min","tags":["angular","convention"],"creationDate":"2026-04-08T20:44:36+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-Jmxg3EZKddb6rXRCV","rule":"typescript:S7652","severity":"BLOCKER","component":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts","project":"OuamboC_juice-shop","line":40,"hash":"8367e64a485ba5dc24eb0bf120c0ca7a","textRange":{"startLine":40,"endLine":40,"startOffset":11,"endOffset":17},"flows":[],"status":"OPEN","message":"Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)","effort":"5min","debt":"5min","tags":["angular","convention"],"creationDate":"2026-04-08T20:44:36+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"CONVENTIONAL","cleanCodeAttributeCategory":"CONSISTENT","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"BLOCKER"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"},{"key":"AZ-JmyD3EZKddb6rXRHo","rule":"typescript:S6861","severity":"CRITICAL","component":"OuamboC_juice-shop:models/index.ts","project":"OuamboC_juice-shop","line":30,"hash":"900371fac0fb4beaf44183f9d57fc6a2","textRange":{"startLine":30,"endLine":30,"startOffset":0,"endOffset":33},"flows":[],"status":"OPEN","message":"Exporting mutable \u0027let\u0027 binding, use \u0027const\u0027 instead.","effort":"5min","debt":"5min","tags":[],"creationDate":"2026-04-08T18:49:36+0000","updateDate":"2026-07-22T11:32:22+0000","type":"CODE_SMELL","organization":"wenghr","cleanCodeAttribute":"MODULAR","cleanCodeAttributeCategory":"ADAPTABLE","impacts":[{"softwareQuality":"MAINTAINABILITY","severity":"HIGH"},{"softwareQuality":"RELIABILITY","severity":"MEDIUM"}],"issueStatus":"OPEN","projectName":"juice-shop","internalTags":[],"lastChangeAnalysisUuid":"6ba2aa12-ef75-413d-9154-89869af24a65","lastChangeSource":"ANALYSIS"}],"components":[{"organization":"wenghr","key":"OuamboC_juice-shop:server.ts","uuid":"AZ-JmwlVEZKddb6rXRAV","enabled":true,"qualifier":"FIL","name":"server.ts","longName":"server.ts","path":"server.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/app/contact/contact.component.html","uuid":"AZ-JmwlUEZKddb6rXQ5J","enabled":true,"qualifier":"FIL","name":"contact.component.html","longName":"frontend/src/app/contact/contact.component.html","path":"frontend/src/app/contact/contact.component.html"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts","uuid":"AZ-JmwlUEZKddb6rXQ4g","enabled":true,"qualifier":"FIL","name":"navbar.component.spec.ts","longName":"frontend/src/app/navbar/navbar.component.spec.ts","path":"frontend/src/app/navbar/navbar.component.spec.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts","uuid":"AZ-JmwlTEZKddb6rXQzp","enabled":true,"qualifier":"FIL","name":"challenge-card.component.ts","longName":"frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts","path":"frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:routes/fileUpload.ts","uuid":"AZ-JmwlVEZKddb6rXQ_x","enabled":true,"qualifier":"FIL","name":"fileUpload.ts","longName":"routes/fileUpload.ts","path":"routes/fileUpload.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:data/datacreator.ts","uuid":"AZ-JmwlVEZKddb6rXQ-J","enabled":true,"qualifier":"FIL","name":"datacreator.ts","longName":"data/datacreator.ts","path":"data/datacreator.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:lib/startup/registerWebsocketEvents.ts","uuid":"AZ-JmwlVEZKddb6rXQ-M","enabled":true,"qualifier":"FIL","name":"registerWebsocketEvents.ts","longName":"lib/startup/registerWebsocketEvents.ts","path":"lib/startup/registerWebsocketEvents.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:Dockerfile","uuid":"AZ-JmwlVEZKddb6rXRAa","enabled":true,"qualifier":"FIL","name":"Dockerfile","longName":"Dockerfile","path":"Dockerfile"},{"organization":"wenghr","key":"OuamboC_juice-shop:lib/startup/validateConfig.ts","uuid":"AZ-JmwlVEZKddb6rXQ-P","enabled":true,"qualifier":"FIL","name":"validateConfig.ts","longName":"lib/startup/validateConfig.ts","path":"lib/startup/validateConfig.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:.github/workflows/frontend-bundle-analysis.yml","uuid":"AZ-JmwlVEZKddb6rXQ_E","enabled":true,"qualifier":"FIL","name":"frontend-bundle-analysis.yml","longName":".github/workflows/frontend-bundle-analysis.yml","path":".github/workflows/frontend-bundle-analysis.yml"},{"organization":"wenghr","key":"OuamboC_juice-shop:test/server/order.unit.test.ts","uuid":"AZ-JmwlUEZKddb6rXQ6V","enabled":true,"qualifier":"FIL","name":"order.unit.test.ts","longName":"test/server/order.unit.test.ts","path":"test/server/order.unit.test.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:.github/workflows/image_actions.yml","uuid":"AZ-JmwlVEZKddb6rXQ_H","enabled":true,"qualifier":"FIL","name":"image_actions.yml","longName":".github/workflows/image_actions.yml","path":".github/workflows/image_actions.yml"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts","uuid":"AZ-JmwlUEZKddb6rXQ31","enabled":true,"qualifier":"FIL","name":"mat-search-bar.component.ts","longName":"frontend/src/app/mat-search-bar/mat-search-bar.component.ts","path":"frontend/src/app/mat-search-bar/mat-search-bar.component.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.html","uuid":"AZ-JmwlUEZKddb6rXQ32","enabled":true,"qualifier":"FIL","name":"mat-search-bar.component.html","longName":"frontend/src/app/mat-search-bar/mat-search-bar.component.html","path":"frontend/src/app/mat-search-bar/mat-search-bar.component.html"},{"organization":"wenghr","key":"OuamboC_juice-shop:.github/workflows/release.yml","uuid":"AZ-JmwlVEZKddb6rXQ_J","enabled":true,"qualifier":"FIL","name":"release.yml","longName":".github/workflows/release.yml","path":".github/workflows/release.yml"},{"organization":"wenghr","key":"OuamboC_juice-shop:lib/xml.ts","uuid":"AZ-JmwlVEZKddb6rXQ-Z","enabled":true,"qualifier":"FIL","name":"xml.ts","longName":"lib/xml.ts","path":"lib/xml.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/package.json","uuid":"AZ-JmwlUEZKddb6rXQ6P","enabled":true,"qualifier":"FIL","name":"package.json","longName":"frontend/package.json","path":"frontend/package.json"},{"organization":"wenghr","key":"OuamboC_juice-shop:.github/workflows/ci.yml","uuid":"AZ-JmwlVEZKddb6rXQ_Q","enabled":true,"qualifier":"FIL","name":"ci.yml","longName":".github/workflows/ci.yml","path":".github/workflows/ci.yml"},{"organization":"wenghr","key":"OuamboC_juice-shop:lib/scripts/lintConfig.ts","uuid":"AZ-JmwlVEZKddb6rXQ-a","enabled":true,"qualifier":"FIL","name":"lintConfig.ts","longName":"lib/scripts/lintConfig.ts","path":"lib/scripts/lintConfig.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/styles.scss","uuid":"AZ-JmwlUEZKddb6rXQ6G","enabled":true,"qualifier":"FIL","name":"styles.scss","longName":"frontend/src/styles.scss","path":"frontend/src/styles.scss"},{"organization":"wenghr","key":"OuamboC_juice-shop:lib/utils.ts","uuid":"AZ-JmwlVEZKddb6rXQ-h","enabled":true,"qualifier":"FIL","name":"utils.ts","longName":"lib/utils.ts","path":"lib/utils.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop","uuid":"AZ-JmNrYpL85n_HM90Bc","enabled":true,"qualifier":"TRK","name":"juice-shop","longName":"juice-shop"},{"organization":"wenghr","key":"OuamboC_juice-shop:test/cypress/e2e/chatbot.spec.ts","uuid":"AZ-JmwlUEZKddb6rXQ8A","enabled":true,"qualifier":"FIL","name":"chatbot.spec.ts","longName":"test/cypress/e2e/chatbot.spec.ts","path":"test/cypress/e2e/chatbot.spec.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/app/login/login.component.html","uuid":"AZ-JmwlUEZKddb6rXQ2v","enabled":true,"qualifier":"FIL","name":"login.component.html","longName":"frontend/src/app/login/login.component.html","path":"frontend/src/app/login/login.component.html"},{"organization":"wenghr","key":"OuamboC_juice-shop:routes/login.ts","uuid":"AZ-JmwlVEZKddb6rXQ_g","enabled":true,"qualifier":"FIL","name":"login.ts","longName":"routes/login.ts","path":"routes/login.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:test/server/webhook.unit.test.ts","uuid":"AZ-JmwlUEZKddb6rXQ6w","enabled":true,"qualifier":"FIL","name":"webhook.unit.test.ts","longName":"test/server/webhook.unit.test.ts","path":"test/server/webhook.unit.test.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:test/server/accuracy.unit.test.ts","uuid":"AZ-JmwlUEZKddb6rXQ6t","enabled":true,"qualifier":"FIL","name":"accuracy.unit.test.ts","longName":"test/server/accuracy.unit.test.ts","path":"test/server/accuracy.unit.test.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.html","uuid":"AZ-JmwlTEZKddb6rXQzs","enabled":true,"qualifier":"FIL","name":"challenge-card.component.html","longName":"frontend/src/app/score-board/components/challenge-card/challenge-card.component.html","path":"frontend/src/app/score-board/components/challenge-card/challenge-card.component.html"},{"organization":"wenghr","key":"OuamboC_juice-shop:models/index.ts","uuid":"AZ-JmwlVEZKddb6rXQ-z","enabled":true,"qualifier":"FIL","name":"index.ts","longName":"models/index.ts","path":"models/index.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:routes/vulnCodeSnippet.ts","uuid":"AZ-JmwlVEZKddb6rXQ_1","enabled":true,"qualifier":"FIL","name":"vulnCodeSnippet.ts","longName":"routes/vulnCodeSnippet.ts","path":"routes/vulnCodeSnippet.ts"},{"organization":"wenghr","key":"OuamboC_juice-shop:package.json","uuid":"AZ-JmwlVEZKddb6rXRAS","enabled":true,"qualifier":"FIL","name":"package.json","longName":"package.json","path":"package.json"}],"organizations":[{"key":"wenghr","name":"WengHR"}],"facets":[]}
+{
+    "total": 626,
+    "p": 1,
+    "ps": 50,
+    "paging": {
+        "pageIndex": 1,
+        "pageSize": 50,
+        "total": 626
+    },
+    "effortTotal": 8241,
+    "debtTotal": 8241,
+    "issues": [
+        {
+            "key": "AZ-JmxvxEZKddb6rXRDs",
+            "rule": "text:S8564",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/package.json",
+            "project": "OuamboC_juice-shop",
+            "flows": [],
+            "status": "OPEN",
+            "message": "Dependency versions are not predictable if the lock file (package-lock.json, npm-shrinkwrap.json, bun.lock, pnpm-lock.yaml or yarn.lock) is missing.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [],
+            "creationDate": "2026-06-23T22:37:28+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyQXEZKddb6rXRJu",
+            "rule": "text:S8564",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:package.json",
+            "project": "OuamboC_juice-shop",
+            "flows": [],
+            "status": "OPEN",
+            "message": "Dependency versions are not predictable if the lock file (package-lock.json, npm-shrinkwrap.json, bun.lock, pnpm-lock.yaml or yarn.lock) is missing.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [],
+            "creationDate": "2026-06-23T22:37:28+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx8KEZKddb6rXRGe",
+            "rule": "typescript:S5332",
+            "severity": "MINOR",
+            "component": "OuamboC_juice-shop:data/datacreator.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 86,
+            "hash": "3a03347bac59fe81991dc3dda486579f",
+            "textRange": {
+                "startLine": 86,
+                "endLine": 86,
+                "startOffset": 38,
+                "endOffset": 70
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using http protocol is insecure. Use https instead.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-06-22T07:10:00+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx8KEZKddb6rXRGg",
+            "rule": "typescript:S5332",
+            "severity": "MINOR",
+            "component": "OuamboC_juice-shop:data/datacreator.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 173,
+            "hash": "2e1ef6dc20616376379913496f20a655",
+            "textRange": {
+                "startLine": 173,
+                "endLine": 173,
+                "startOffset": 19,
+                "endOffset": 51
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using http protocol is insecure. Use https instead.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-06-22T07:10:00+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxv3EZKddb6rXRDt",
+            "rule": "typescript:S5914",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:test/server/order.unit.test.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 253,
+            "hash": "05fbe57c29e2c56b5e85256af5593a0a",
+            "textRange": {
+                "startLine": 253,
+                "endLine": 253,
+                "startOffset": 14,
+                "endOffset": 18
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Replace this assertion; it always succeeds.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "bun",
+                "chai",
+                "confusing",
+                "cypress",
+                "jasmine",
+                "jest",
+                "node",
+                "playwright",
+                "suspicious",
+                "tests",
+                "vitest"
+            ],
+            "creationDate": "2026-06-16T08:18:41+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "LOGICAL",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx-aEZKddb6rXRG_",
+            "rule": "typescript:S4624",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:lib/scripts/lintConfig.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 33,
+            "hash": "dc756cf037c715fcac1415ad830b1fa4",
+            "textRange": {
+                "startLine": 33,
+                "endLine": 33,
+                "startOffset": 47,
+                "endOffset": 66
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Refactor this code to not use nested template literals.",
+            "effort": "10min",
+            "debt": "10min",
+            "tags": [
+                "brain-overload",
+                "confusing",
+                "editable-source",
+                "es2015"
+            ],
+            "creationDate": "2026-06-12T20:51:11+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx8gEZKddb6rXRGt",
+            "rule": "typescript:S4624",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:lib/startup/validateConfig.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 60,
+            "hash": "971bdce40910b4528856ff03596f215e",
+            "textRange": {
+                "startLine": 60,
+                "endLine": 60,
+                "startOffset": 40,
+                "endOffset": 59
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Refactor this code to not use nested template literals.",
+            "effort": "10min",
+            "debt": "10min",
+            "tags": [
+                "brain-overload",
+                "confusing",
+                "editable-source",
+                "es2015"
+            ],
+            "creationDate": "2026-06-12T19:47:01+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxo_EZKddb6rXRDH",
+            "rule": "Web:InputWithoutLabelCheck",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/src/app/contact/contact.component.html",
+            "project": "OuamboC_juice-shop",
+            "line": 40,
+            "hash": "24f5df6776361c09b1d7c04e2da6032b",
+            "textRange": {
+                "startLine": 40,
+                "endLine": 40,
+                "startOffset": 12,
+                "endOffset": 97
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Add an \"id\" attribute to this input field and associate it with a label.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "accessibility",
+                "wcag2-a"
+            ],
+            "creationDate": "2026-06-12T19:46:20+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "BUG",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxo_EZKddb6rXRDK",
+            "rule": "Web:S7927",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/src/app/contact/contact.component.html",
+            "project": "OuamboC_juice-shop",
+            "line": 65,
+            "hash": "d394cf8933f8a9f1a1b3d1f4496a9864",
+            "textRange": {
+                "startLine": 65,
+                "endLine": 67,
+                "startOffset": 4,
+                "endOffset": 45
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "The accessible name should be part of the visible label.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "a11y",
+                "accessibility",
+                "usability",
+                "wcag"
+            ],
+            "creationDate": "2026-06-12T19:46:20+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxd5EZKddb6rXRBv",
+            "rule": "Web:S7927",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/src/app/login/login.component.html",
+            "project": "OuamboC_juice-shop",
+            "line": 88,
+            "hash": "a6c75f4f469078d48916a89069b24c02",
+            "textRange": {
+                "startLine": 88,
+                "endLine": 93,
+                "startOffset": 8,
+                "endOffset": 9
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "The accessible name should be part of the visible label.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "a11y",
+                "accessibility",
+                "usability",
+                "wcag"
+            ],
+            "creationDate": "2026-06-12T19:46:20+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx8gEZKddb6rXRGu",
+            "rule": "typescript:S6582",
+            "severity": "MINOR",
+            "component": "OuamboC_juice-shop:lib/startup/validateConfig.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 95,
+            "hash": "91f0a58d5bae3e94e0bfbaffe1813c54",
+            "textRange": {
+                "startLine": 95,
+                "endLine": 95,
+                "startOffset": 8,
+                "endOffset": 26
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Prefer using an optional chain expression instead, as it\u0027s more concise and easier to read.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "editable-source",
+                "type-dependent"
+            ],
+            "creationDate": "2026-06-12T18:04:25+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxv_EZKddb6rXRDu",
+            "rule": "typescript:S2699",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:test/server/accuracy.unit.test.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 62,
+            "hash": "8ebbcfffdbc7f9e77544343453f07b2c",
+            "textRange": {
+                "startLine": 62,
+                "endLine": 62,
+                "startOffset": 7,
+                "endOffset": 9
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Add at least one assertion to this test case.",
+            "effort": "10min",
+            "debt": "10min",
+            "tags": [
+                "chai",
+                "cypress",
+                "editable-source",
+                "jasmine",
+                "jest",
+                "mocha",
+                "node",
+                "playwright",
+                "sinon",
+                "supertest",
+                "tests",
+                "type-dependent",
+                "vitest"
+            ],
+            "creationDate": "2026-06-12T14:37:28+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TESTED",
+            "cleanCodeAttributeCategory": "ADAPTABLE",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyTeEZKddb6rXRKJ",
+            "rule": "docker:S6505",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:Dockerfile",
+            "project": "OuamboC_juice-shop",
+            "line": 5,
+            "hash": "253f5808f513743e4a1d33784440d0c8",
+            "textRange": {
+                "startLine": 5,
+                "endLine": 5,
+                "startOffset": 4,
+                "endOffset": 15
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-06-12T10:33:30+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyTeEZKddb6rXRKK",
+            "rule": "docker:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:Dockerfile",
+            "project": "OuamboC_juice-shop",
+            "line": 5,
+            "hash": "253f5808f513743e4a1d33784440d0c8",
+            "textRange": {
+                "startLine": 5,
+                "endLine": 5,
+                "startOffset": 4,
+                "endOffset": 15
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-06-12T10:33:30+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmxknEZKddb6rXRCk",
+            "rule": "typescript:S5976",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 385,
+            "hash": "03655087eb51dca8edf37ebc7e6b323b",
+            "textRange": {
+                "startLine": 385,
+                "endLine": 385,
+                "startOffset": 11,
+                "endOffset": 72
+            },
+            "flows": [
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts",
+                            "textRange": {
+                                "startLine": 387,
+                                "endLine": 387,
+                                "startOffset": 44,
+                                "endOffset": 50
+                            },
+                            "msg": "Value to parameterize"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts",
+                            "textRange": {
+                                "startLine": 389,
+                                "endLine": 389,
+                                "startOffset": 73,
+                                "endOffset": 74
+                            },
+                            "msg": "Value to parameterize"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts",
+                            "textRange": {
+                                "startLine": 392,
+                                "endLine": 392,
+                                "startOffset": 11,
+                                "endOffset": 52
+                            },
+                            "msg": "Related test"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts",
+                            "textRange": {
+                                "startLine": 399,
+                                "endLine": 399,
+                                "startOffset": 11,
+                                "endOffset": 49
+                            },
+                            "msg": "Related test"
+                        }
+                    ]
+                }
+            ],
+            "status": "OPEN",
+            "message": "Replace these 3 tests with a single Parameterized one.",
+            "effort": "10min",
+            "debt": "10min",
+            "tags": [
+                "bad-practice",
+                "clumsy",
+                "jest",
+                "playwright",
+                "tests",
+                "vitest"
+            ],
+            "creationDate": "2026-06-09T13:57:00+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyTeEZKddb6rXRKH",
+            "rule": "docker:S6505",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:Dockerfile",
+            "project": "OuamboC_juice-shop",
+            "line": 4,
+            "hash": "93642e6c339404c69c71f1fe872f0d72",
+            "textRange": {
+                "startLine": 4,
+                "endLine": 4,
+                "startOffset": 4,
+                "endOffset": 15
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-06-05T12:44:04+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyTeEZKddb6rXRKI",
+            "rule": "docker:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:Dockerfile",
+            "project": "OuamboC_juice-shop",
+            "line": 4,
+            "hash": "93642e6c339404c69c71f1fe872f0d72",
+            "textRange": {
+                "startLine": 4,
+                "endLine": 4,
+                "startOffset": 4,
+                "endOffset": 36
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-06-05T12:44:04+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx-QEZKddb6rXRG8",
+            "rule": "typescript:S6606",
+            "severity": "MINOR",
+            "component": "OuamboC_juice-shop:lib/xml.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 16,
+            "hash": "fdd5ff53e1a7fc7fc7e3ba76a4455ea7",
+            "textRange": {
+                "startLine": 16,
+                "endLine": 25,
+                "startOffset": 2,
+                "endOffset": 3
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Prefer using nullish coalescing operator (`??\u003d`) instead of an assignment expression, as it is simpler to read.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "es2020",
+                "nullish-coalescing",
+                "type-dependent"
+            ],
+            "creationDate": "2026-06-05T12:09:40+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx-QEZKddb6rXRG-",
+            "rule": "tssecurity:S5334",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:lib/xml.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 38,
+            "hash": "a145e57bd515fd18c9306c5f619e9e13",
+            "textRange": {
+                "startLine": 38,
+                "endLine": 38,
+                "startOffset": 20,
+                "endOffset": 32
+            },
+            "flows": [
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:lib/xml.ts",
+                            "textRange": {
+                                "startLine": 38,
+                                "endLine": 38,
+                                "startOffset": 20,
+                                "endOffset": 32
+                            },
+                            "msg": "Sink: this invocation is not safe; a malicious value can be used as argument"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:lib/xml.ts",
+                            "textRange": {
+                                "startLine": 36,
+                                "endLine": 36,
+                                "startOffset": 29,
+                                "endOffset": 33
+                            },
+                            "msg": "A malicious value can be assigned to field ‘data’"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:lib/xml.ts",
+                            "textRange": {
+                                "startLine": 36,
+                                "endLine": 36,
+                                "startOffset": 29,
+                                "endOffset": 33
+                            },
+                            "msg": "A malicious value was previously assigned to field ‘data’"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:lib/xml.ts",
+                            "textRange": {
+                                "startLine": 33,
+                                "endLine": 33,
+                                "startOffset": 38,
+                                "endOffset": 50
+                            },
+                            "msg": "A malicious value can be assigned to field ‘data’"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 76,
+                                "endLine": 76,
+                                "startOffset": 32,
+                                "endOffset": 46
+                            },
+                            "msg": "Function call: Control is passed to this function, which is on the path to a security sink"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 76,
+                                "endLine": 76,
+                                "startOffset": 47,
+                                "endOffset": 51
+                            },
+                            "msg": "A malicious value was previously assigned to field ‘data’"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 74,
+                                "endLine": 74,
+                                "startOffset": 12,
+                                "endOffset": 16
+                            },
+                            "msg": "A malicious value can be assigned to field ‘data’"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 74,
+                                "endLine": 74,
+                                "startOffset": 24,
+                                "endOffset": 30
+                            },
+                            "msg": "A malicious value was previously assigned to field ‘buffer’"
+                        },
+                        {
+                            "component": "OuamboC_juice-shop:server.ts",
+                            "textRange": {
+                                "startLine": 309,
+                                "endLine": 309,
+                                "startOffset": 6,
+                                "endOffset": 10
+                            },
+                            "msg": "Source: a user can craft an HTTP request with malicious content"
+                        }
+                    ]
+                }
+            ],
+            "status": "OPEN",
+            "message": "Change this code to not dynamically execute code influenced by user-controlled data.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe"
+            ],
+            "creationDate": "2026-06-05T12:09:40+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx-QEZKddb6rXRG9",
+            "rule": "typescript:S1523",
+            "severity": "CRITICAL",
+            "component": "OuamboC_juice-shop:lib/xml.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 38,
+            "hash": "a145e57bd515fd18c9306c5f619e9e13",
+            "textRange": {
+                "startLine": 38,
+                "endLine": 38,
+                "startOffset": 17,
+                "endOffset": 32
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Make sure that this dynamic injection or execution of code is safe.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-06-05T12:09:40+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "HIGH"
+                },
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyIZEZKddb6rXRIv",
+            "rule": "typescript:S3776",
+            "severity": "CRITICAL",
+            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 70,
+            "hash": "ae9b7619782275285c1f19cd11b60404",
+            "textRange": {
+                "startLine": 70,
+                "endLine": 70,
+                "startOffset": 15,
+                "endOffset": 30
+            },
+            "flows": [
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 71,
+                                "endLine": 71,
+                                "startOffset": 2,
+                                "endOffset": 4
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 73,
+                                "endLine": 73,
+                                "startOffset": 4,
+                                "endOffset": 6
+                            },
+                            "msg": "+2 (incl. 1 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 93,
+                                "endLine": 93,
+                                "startOffset": 6,
+                                "endOffset": 10
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 73,
+                                "endLine": 73,
+                                "startOffset": 31,
+                                "endOffset": 32
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 80,
+                                "endLine": 80,
+                                "startOffset": 8,
+                                "endOffset": 13
+                            },
+                            "msg": "+3 (incl. 2 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 81,
+                                "endLine": 81,
+                                "startOffset": 50,
+                                "endOffset": 51
+                            },
+                            "msg": "+4 (incl. 3 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 82,
+                                "endLine": 82,
+                                "startOffset": 8,
+                                "endOffset": 10
+                            },
+                            "msg": "+4 (incl. 3 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 88,
+                                "endLine": 88,
+                                "startOffset": 10,
+                                "endOffset": 14
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/fileUpload.ts",
+                            "textRange": {
+                                "startLine": 83,
+                                "endLine": 83,
+                                "startOffset": 10,
+                                "endOffset": 12
+                            },
+                            "msg": "+5 (incl. 4 for nesting)"
+                        }
+                    ]
+                }
+            ],
+            "status": "OPEN",
+            "message": "Refactor this function to reduce its Cognitive Complexity from 22 to the 15 allowed.",
+            "effort": "12min",
+            "debt": "12min",
+            "tags": [
+                "brain-overload",
+                "editable-source"
+            ],
+            "creationDate": "2026-06-05T12:09:40+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "FOCUSED",
+            "cleanCodeAttributeCategory": "ADAPTABLE",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEPEZKddb6rXRH1",
+            "rule": "githubactions:S7637",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/image_actions.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 33,
+            "hash": "6cb85a81a2271b38531d8e495d8d7e91",
+            "textRange": {
+                "startLine": 33,
+                "endLine": 33,
+                "startOffset": 14,
+                "endOffset": 43
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Use full commit SHA hash for this dependency.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-06-05T07:23:05+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEPEZKddb6rXRH2",
+            "rule": "githubactions:S7637",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/image_actions.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 42,
+            "hash": "619ade11fe2e4bd447a5574e184780ce",
+            "textRange": {
+                "startLine": 42,
+                "endLine": 42,
+                "startOffset": 14,
+                "endOffset": 48
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Use full commit SHA hash for this dependency.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-06-05T07:23:05+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmxysEZKddb6rXREJ",
+            "rule": "typescript:S2699",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:test/cypress/e2e/chatbot.spec.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 11,
+            "hash": "90716db1a53236a7874d5e2b67f5205f",
+            "textRange": {
+                "startLine": 11,
+                "endLine": 11,
+                "startOffset": 2,
+                "endOffset": 4
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Add at least one assertion to this test case.",
+            "effort": "10min",
+            "debt": "10min",
+            "tags": [
+                "chai",
+                "cypress",
+                "editable-source",
+                "jasmine",
+                "jest",
+                "mocha",
+                "node",
+                "playwright",
+                "sinon",
+                "supertest",
+                "tests",
+                "type-dependent",
+                "vitest"
+            ],
+            "creationDate": "2026-06-04T20:30:53+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TESTED",
+            "cleanCodeAttributeCategory": "ADAPTABLE",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyB2EZKddb6rXRHT",
+            "rule": "typescript:S7737",
+            "severity": "MINOR",
+            "component": "OuamboC_juice-shop:lib/utils.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 153,
+            "hash": "627e947d995974954f52e5a77b9804da",
+            "textRange": {
+                "startLine": 153,
+                "endLine": 157,
+                "startOffset": 2,
+                "endOffset": 3
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Do not use an object literal as default for parameter `isEnvironmentFunctions`.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "confusing",
+                "editable-source",
+                "pitfall"
+            ],
+            "creationDate": "2026-05-31T20:03:58+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CLEAR",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                },
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyJmEZKddb6rXRJC",
+            "rule": "typescript:S3776",
+            "severity": "CRITICAL",
+            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 70,
+            "hash": "4503c3827be617f9c1c0c21867180d9b",
+            "textRange": {
+                "startLine": 70,
+                "endLine": 70,
+                "startOffset": 162,
+                "endOffset": 164
+            },
+            "flows": [
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 75,
+                                "endLine": 75,
+                                "startOffset": 4,
+                                "endOffset": 6
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 79,
+                                "endLine": 79,
+                                "startOffset": 4,
+                                "endOffset": 9
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 89,
+                                "endLine": 89,
+                                "startOffset": 2,
+                                "endOffset": 4
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 91,
+                                "endLine": 91,
+                                "startOffset": 4,
+                                "endOffset": 6
+                            },
+                            "msg": "+2 (incl. 1 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 92,
+                                "endLine": 92,
+                                "startOffset": 6,
+                                "endOffset": 8
+                            },
+                            "msg": "+3 (incl. 2 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 98,
+                                "endLine": 98,
+                                "startOffset": 8,
+                                "endOffset": 12
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 93,
+                                "endLine": 93,
+                                "startOffset": 8,
+                                "endOffset": 10
+                            },
+                            "msg": "+4 (incl. 3 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 95,
+                                "endLine": 95,
+                                "startOffset": 10,
+                                "endOffset": 14
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 100,
+                                "endLine": 100,
+                                "startOffset": 8,
+                                "endOffset": 10
+                            },
+                            "msg": "+4 (incl. 3 for nesting)"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 104,
+                                "endLine": 104,
+                                "startOffset": 2,
+                                "endOffset": 4
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                },
+                {
+                    "locations": [
+                        {
+                            "component": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+                            "textRange": {
+                                "startLine": 109,
+                                "endLine": 109,
+                                "startOffset": 4,
+                                "endOffset": 8
+                            },
+                            "msg": "+1"
+                        }
+                    ]
+                }
+            ],
+            "status": "OPEN",
+            "message": "Refactor this function to reduce its Cognitive Complexity from 20 to the 15 allowed.",
+            "effort": "10min",
+            "debt": "10min",
+            "tags": [
+                "brain-overload",
+                "editable-source"
+            ],
+            "creationDate": "2026-05-31T15:46:05+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "FOCUSED",
+            "cleanCodeAttributeCategory": "ADAPTABLE",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmxwDEZKddb6rXRDv",
+            "rule": "typescript:S2699",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:test/server/webhook.unit.test.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 37,
+            "hash": "736714d1aa026bdf6624ab1256ddff5e",
+            "textRange": {
+                "startLine": 37,
+                "endLine": 37,
+                "startOffset": 9,
+                "endOffset": 11
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Add at least one assertion to this test case.",
+            "effort": "10min",
+            "debt": "10min",
+            "tags": [
+                "chai",
+                "cypress",
+                "editable-source",
+                "jasmine",
+                "jest",
+                "mocha",
+                "node",
+                "playwright",
+                "sinon",
+                "supertest",
+                "tests",
+                "type-dependent",
+                "vitest"
+            ],
+            "creationDate": "2026-05-26T09:20:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TESTED",
+            "cleanCodeAttributeCategory": "ADAPTABLE",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmxGhEZKddb6rXRAt",
+            "rule": "Web:MouseEventWithoutKeyboardEquivalentCheck",
+            "severity": "MINOR",
+            "component": "OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.html",
+            "project": "OuamboC_juice-shop",
+            "line": 9,
+            "hash": "e22df83817562a2e6b500336d849c4aa",
+            "textRange": {
+                "startLine": 9,
+                "endLine": 9,
+                "startOffset": 0,
+                "endOffset": 97
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Add a \u0027onKeyDown|onKeyUp\u0027 attribute to this \u003cdiv\u003e tag.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "accessibility"
+            ],
+            "creationDate": "2026-05-26T08:19:12+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "BUG",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "LOW"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmxGdEZKddb6rXRAs",
+            "rule": "typescript:S7059",
+            "severity": "CRITICAL",
+            "component": "OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 37,
+            "hash": "c77644ccb5f6b7ce8cf65d77258d59bf",
+            "textRange": {
+                "startLine": 37,
+                "endLine": 40,
+                "startOffset": 4,
+                "endOffset": 6
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Refactor this asynchronous operation outside of the constructor.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "es2017",
+                "type-dependent"
+            ],
+            "creationDate": "2026-05-26T08:19:12+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "MODULAR",
+            "cleanCodeAttributeCategory": "ADAPTABLE",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "HIGH"
+                },
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "HIGH"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyGpEZKddb6rXRIh",
+            "rule": "typescript:S7721",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:routes/login.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 68,
+            "hash": "d4e777017c5ee0bd2d17aa8f4ac22f0f",
+            "textRange": {
+                "startLine": 68,
+                "endLine": 68,
+                "startOffset": 2,
+                "endOffset": 37
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Move function \u0027verifyPostLoginChallenges\u0027 to the outer scope.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "editable-source",
+                "javascript",
+                "optimization",
+                "performance"
+            ],
+            "creationDate": "2026-05-25T09:36:12+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "EFFICIENT",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmx8SEZKddb6rXRGq",
+            "rule": "typescript:S8786",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:lib/startup/registerWebsocketEvents.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 46,
+            "hash": "99c52caaf6cd81085307b998426c5566",
+            "textRange": {
+                "startLine": 46,
+                "endLine": 46,
+                "startOffset": 90,
+                "endOffset": 161
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Simplify this regular expression to reduce its runtime, as it has super-linear performance due to backtracking.",
+            "effort": "20min",
+            "debt": "20min",
+            "tags": [
+                "performance",
+                "regex"
+            ],
+            "creationDate": "2026-05-19T15:12:02+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "EFFICIENT",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEfEZKddb6rXRH9",
+            "rule": "githubactions:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/ci.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 36,
+            "hash": "454156aa2e91839cf6fbf1ac76d67606",
+            "textRange": {
+                "startLine": 36,
+                "endLine": 36,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEfEZKddb6rXRH-",
+            "rule": "githubactions:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/ci.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 38,
+            "hash": "454156aa2e91839cf6fbf1ac76d67606",
+            "textRange": {
+                "startLine": 38,
+                "endLine": 38,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEfEZKddb6rXRIK",
+            "rule": "githubactions:S6505",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/ci.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 238,
+            "hash": "62fb6988af49209ac2abdddc35bdc887",
+            "textRange": {
+                "startLine": 238,
+                "endLine": 238,
+                "startOffset": 13,
+                "endOffset": 24
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEfEZKddb6rXRIL",
+            "rule": "githubactions:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/ci.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 238,
+            "hash": "62fb6988af49209ac2abdddc35bdc887",
+            "textRange": {
+                "startLine": 238,
+                "endLine": 238,
+                "startOffset": 13,
+                "endOffset": 24
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEfEZKddb6rXRIQ",
+            "rule": "githubactions:S6505",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/ci.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 292,
+            "hash": "862e6684973e97b3ef683ebf0e060068",
+            "textRange": {
+                "startLine": 292,
+                "endLine": 292,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEfEZKddb6rXRIR",
+            "rule": "githubactions:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/ci.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 292,
+            "hash": "862e6684973e97b3ef683ebf0e060068",
+            "textRange": {
+                "startLine": 292,
+                "endLine": 292,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyELEZKddb6rXRHv",
+            "rule": "githubactions:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/frontend-bundle-analysis.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 26,
+            "hash": "454156aa2e91839cf6fbf1ac76d67606",
+            "textRange": {
+                "startLine": 26,
+                "endLine": 26,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyELEZKddb6rXRHw",
+            "rule": "githubactions:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/frontend-bundle-analysis.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 31,
+            "hash": "454156aa2e91839cf6fbf1ac76d67606",
+            "textRange": {
+                "startLine": 31,
+                "endLine": 31,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEVEZKddb6rXRH5",
+            "rule": "githubactions:S6505",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/release.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 55,
+            "hash": "862e6684973e97b3ef683ebf0e060068",
+            "textRange": {
+                "startLine": 55,
+                "endLine": 55,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Omitting \"--ignore-scripts\" allows lifecycle scripts to run during package installation.",
+            "effort": "30min",
+            "debt": "30min",
+            "tags": [
+                "cwe",
+                "former-hotspot"
+            ],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "TRUSTWORTHY",
+            "cleanCodeAttributeCategory": "RESPONSIBLE",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyEVEZKddb6rXRH6",
+            "rule": "githubactions:S8543",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:.github/workflows/release.yml",
+            "project": "OuamboC_juice-shop",
+            "line": 55,
+            "hash": "862e6684973e97b3ef683ebf0e060068",
+            "textRange": {
+                "startLine": 55,
+                "endLine": 55,
+                "startOffset": 10,
+                "endOffset": 21
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Using dependencies without locking resolved versions is security-sensitive.",
+            "effort": "1h",
+            "debt": "1h",
+            "tags": [],
+            "creationDate": "2026-04-13T11:04:48+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "VULNERABILITY",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "COMPLETE",
+            "cleanCodeAttributeCategory": "INTENTIONAL",
+            "impacts": [
+                {
+                    "softwareQuality": "SECURITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmxuOEZKddb6rXRDk",
+            "rule": "css:S7924",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/src/styles.scss",
+            "project": "OuamboC_juice-shop",
+            "line": 683,
+            "hash": "c280b98578b7353c78e39f6cfe57cecf",
+            "textRange": {
+                "startLine": 683,
+                "endLine": 683,
+                "startOffset": 4,
+                "endOffset": 27
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Text does not meet the minimal contrast requirement with its background.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "accessibility",
+                "contrast",
+                "css",
+                "wcag"
+            ],
+            "creationDate": "2026-04-12T21:49:21+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmxuOEZKddb6rXRDl",
+            "rule": "css:S7924",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/src/styles.scss",
+            "project": "OuamboC_juice-shop",
+            "line": 696,
+            "hash": "89ad469da0ed63f452e1db0fe3ef5867",
+            "textRange": {
+                "startLine": 696,
+                "endLine": 696,
+                "startOffset": 4,
+                "endOffset": 27
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Text does not meet the minimal contrast requirement with its background.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "accessibility",
+                "contrast",
+                "css",
+                "wcag"
+            ],
+            "creationDate": "2026-04-12T21:49:21+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxg6EZKddb6rXRCW",
+            "rule": "Web:InputWithoutLabelCheck",
+            "severity": "MAJOR",
+            "component": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.html",
+            "project": "OuamboC_juice-shop",
+            "line": 8,
+            "hash": "fe3f24934f9d66d6ac16e48e5468820d",
+            "textRange": {
+                "startLine": 8,
+                "endLine": 11,
+                "startOffset": 2,
+                "endOffset": 66
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Add an \"id\" attribute to this input field and associate it with a label.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "accessibility",
+                "wcag2-a"
+            ],
+            "creationDate": "2026-04-08T20:44:36+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "BUG",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxg3EZKddb6rXRCR",
+            "rule": "typescript:S7652",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 36,
+            "hash": "9a726a2bb6cab03b601180e732be8c6b",
+            "textRange": {
+                "startLine": 36,
+                "endLine": 36,
+                "startOffset": 11,
+                "endOffset": 17
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "angular",
+                "convention"
+            ],
+            "creationDate": "2026-04-08T20:44:36+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxg3EZKddb6rXRCS",
+            "rule": "typescript:S7652",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 37,
+            "hash": "fd73f6c2c02c02baa7f13bee69b0fd78",
+            "textRange": {
+                "startLine": 37,
+                "endLine": 37,
+                "startOffset": 11,
+                "endOffset": 18
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "angular",
+                "convention"
+            ],
+            "creationDate": "2026-04-08T20:44:36+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxg3EZKddb6rXRCT",
+            "rule": "typescript:S7652",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 38,
+            "hash": "fb93cced50270f93a47d5dfecfeda2b8",
+            "textRange": {
+                "startLine": 38,
+                "endLine": 38,
+                "startOffset": 11,
+                "endOffset": 18
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "angular",
+                "convention"
+            ],
+            "creationDate": "2026-04-08T20:44:36+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxg3EZKddb6rXRCU",
+            "rule": "typescript:S7652",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 39,
+            "hash": "051c5c9abd0aa897d672a5bb64f85fea",
+            "textRange": {
+                "startLine": 39,
+                "endLine": 39,
+                "startOffset": 11,
+                "endOffset": 18
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "angular",
+                "convention"
+            ],
+            "creationDate": "2026-04-08T20:44:36+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-Jmxg3EZKddb6rXRCV",
+            "rule": "typescript:S7652",
+            "severity": "BLOCKER",
+            "component": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 40,
+            "hash": "8367e64a485ba5dc24eb0bf120c0ca7a",
+            "textRange": {
+                "startLine": 40,
+                "endLine": 40,
+                "startOffset": 11,
+                "endOffset": 17
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Output bindings, including aliases, should not be named \"on\", nor prefixed with it (https://angular.dev/guide/components/outputs#choosing-event-names)",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [
+                "angular",
+                "convention"
+            ],
+            "creationDate": "2026-04-08T20:44:36+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "CONVENTIONAL",
+            "cleanCodeAttributeCategory": "CONSISTENT",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "BLOCKER"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        },
+        {
+            "key": "AZ-JmyD3EZKddb6rXRHo",
+            "rule": "typescript:S6861",
+            "severity": "CRITICAL",
+            "component": "OuamboC_juice-shop:models/index.ts",
+            "project": "OuamboC_juice-shop",
+            "line": 30,
+            "hash": "900371fac0fb4beaf44183f9d57fc6a2",
+            "textRange": {
+                "startLine": 30,
+                "endLine": 30,
+                "startOffset": 0,
+                "endOffset": 33
+            },
+            "flows": [],
+            "status": "OPEN",
+            "message": "Exporting mutable \u0027let\u0027 binding, use \u0027const\u0027 instead.",
+            "effort": "5min",
+            "debt": "5min",
+            "tags": [],
+            "creationDate": "2026-04-08T18:49:36+0000",
+            "updateDate": "2026-07-22T11:32:22+0000",
+            "type": "CODE_SMELL",
+            "organization": "wenghr",
+            "cleanCodeAttribute": "MODULAR",
+            "cleanCodeAttributeCategory": "ADAPTABLE",
+            "impacts": [
+                {
+                    "softwareQuality": "MAINTAINABILITY",
+                    "severity": "HIGH"
+                },
+                {
+                    "softwareQuality": "RELIABILITY",
+                    "severity": "MEDIUM"
+                }
+            ],
+            "issueStatus": "OPEN",
+            "projectName": "juice-shop",
+            "internalTags": [],
+            "lastChangeAnalysisUuid": "6ba2aa12-ef75-413d-9154-89869af24a65",
+            "lastChangeSource": "ANALYSIS"
+        }
+    ],
+    "components": [
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:server.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXRAV",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "server.ts",
+            "longName": "server.ts",
+            "path": "server.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/app/contact/contact.component.html",
+            "uuid": "AZ-JmwlUEZKddb6rXQ5J",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "contact.component.html",
+            "longName": "frontend/src/app/contact/contact.component.html",
+            "path": "frontend/src/app/contact/contact.component.html"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/app/navbar/navbar.component.spec.ts",
+            "uuid": "AZ-JmwlUEZKddb6rXQ4g",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "navbar.component.spec.ts",
+            "longName": "frontend/src/app/navbar/navbar.component.spec.ts",
+            "path": "frontend/src/app/navbar/navbar.component.spec.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts",
+            "uuid": "AZ-JmwlTEZKddb6rXQzp",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "challenge-card.component.ts",
+            "longName": "frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts",
+            "path": "frontend/src/app/score-board/components/challenge-card/challenge-card.component.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:routes/fileUpload.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ_x",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "fileUpload.ts",
+            "longName": "routes/fileUpload.ts",
+            "path": "routes/fileUpload.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:data/datacreator.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ-J",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "datacreator.ts",
+            "longName": "data/datacreator.ts",
+            "path": "data/datacreator.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:lib/startup/registerWebsocketEvents.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ-M",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "registerWebsocketEvents.ts",
+            "longName": "lib/startup/registerWebsocketEvents.ts",
+            "path": "lib/startup/registerWebsocketEvents.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:Dockerfile",
+            "uuid": "AZ-JmwlVEZKddb6rXRAa",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "Dockerfile",
+            "longName": "Dockerfile",
+            "path": "Dockerfile"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:lib/startup/validateConfig.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ-P",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "validateConfig.ts",
+            "longName": "lib/startup/validateConfig.ts",
+            "path": "lib/startup/validateConfig.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:.github/workflows/frontend-bundle-analysis.yml",
+            "uuid": "AZ-JmwlVEZKddb6rXQ_E",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "frontend-bundle-analysis.yml",
+            "longName": ".github/workflows/frontend-bundle-analysis.yml",
+            "path": ".github/workflows/frontend-bundle-analysis.yml"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:test/server/order.unit.test.ts",
+            "uuid": "AZ-JmwlUEZKddb6rXQ6V",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "order.unit.test.ts",
+            "longName": "test/server/order.unit.test.ts",
+            "path": "test/server/order.unit.test.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:.github/workflows/image_actions.yml",
+            "uuid": "AZ-JmwlVEZKddb6rXQ_H",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "image_actions.yml",
+            "longName": ".github/workflows/image_actions.yml",
+            "path": ".github/workflows/image_actions.yml"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+            "uuid": "AZ-JmwlUEZKddb6rXQ31",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "mat-search-bar.component.ts",
+            "longName": "frontend/src/app/mat-search-bar/mat-search-bar.component.ts",
+            "path": "frontend/src/app/mat-search-bar/mat-search-bar.component.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/app/mat-search-bar/mat-search-bar.component.html",
+            "uuid": "AZ-JmwlUEZKddb6rXQ32",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "mat-search-bar.component.html",
+            "longName": "frontend/src/app/mat-search-bar/mat-search-bar.component.html",
+            "path": "frontend/src/app/mat-search-bar/mat-search-bar.component.html"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:.github/workflows/release.yml",
+            "uuid": "AZ-JmwlVEZKddb6rXQ_J",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "release.yml",
+            "longName": ".github/workflows/release.yml",
+            "path": ".github/workflows/release.yml"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:lib/xml.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ-Z",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "xml.ts",
+            "longName": "lib/xml.ts",
+            "path": "lib/xml.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/package.json",
+            "uuid": "AZ-JmwlUEZKddb6rXQ6P",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "package.json",
+            "longName": "frontend/package.json",
+            "path": "frontend/package.json"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:.github/workflows/ci.yml",
+            "uuid": "AZ-JmwlVEZKddb6rXQ_Q",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "ci.yml",
+            "longName": ".github/workflows/ci.yml",
+            "path": ".github/workflows/ci.yml"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:lib/scripts/lintConfig.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ-a",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "lintConfig.ts",
+            "longName": "lib/scripts/lintConfig.ts",
+            "path": "lib/scripts/lintConfig.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/styles.scss",
+            "uuid": "AZ-JmwlUEZKddb6rXQ6G",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "styles.scss",
+            "longName": "frontend/src/styles.scss",
+            "path": "frontend/src/styles.scss"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:lib/utils.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ-h",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "utils.ts",
+            "longName": "lib/utils.ts",
+            "path": "lib/utils.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop",
+            "uuid": "AZ-JmNrYpL85n_HM90Bc",
+            "enabled": true,
+            "qualifier": "TRK",
+            "name": "juice-shop",
+            "longName": "juice-shop"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:test/cypress/e2e/chatbot.spec.ts",
+            "uuid": "AZ-JmwlUEZKddb6rXQ8A",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "chatbot.spec.ts",
+            "longName": "test/cypress/e2e/chatbot.spec.ts",
+            "path": "test/cypress/e2e/chatbot.spec.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/app/login/login.component.html",
+            "uuid": "AZ-JmwlUEZKddb6rXQ2v",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "login.component.html",
+            "longName": "frontend/src/app/login/login.component.html",
+            "path": "frontend/src/app/login/login.component.html"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:routes/login.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ_g",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "login.ts",
+            "longName": "routes/login.ts",
+            "path": "routes/login.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:test/server/webhook.unit.test.ts",
+            "uuid": "AZ-JmwlUEZKddb6rXQ6w",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "webhook.unit.test.ts",
+            "longName": "test/server/webhook.unit.test.ts",
+            "path": "test/server/webhook.unit.test.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:test/server/accuracy.unit.test.ts",
+            "uuid": "AZ-JmwlUEZKddb6rXQ6t",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "accuracy.unit.test.ts",
+            "longName": "test/server/accuracy.unit.test.ts",
+            "path": "test/server/accuracy.unit.test.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:frontend/src/app/score-board/components/challenge-card/challenge-card.component.html",
+            "uuid": "AZ-JmwlTEZKddb6rXQzs",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "challenge-card.component.html",
+            "longName": "frontend/src/app/score-board/components/challenge-card/challenge-card.component.html",
+            "path": "frontend/src/app/score-board/components/challenge-card/challenge-card.component.html"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:models/index.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ-z",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "index.ts",
+            "longName": "models/index.ts",
+            "path": "models/index.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:routes/vulnCodeSnippet.ts",
+            "uuid": "AZ-JmwlVEZKddb6rXQ_1",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "vulnCodeSnippet.ts",
+            "longName": "routes/vulnCodeSnippet.ts",
+            "path": "routes/vulnCodeSnippet.ts"
+        },
+        {
+            "organization": "wenghr",
+            "key": "OuamboC_juice-shop:package.json",
+            "uuid": "AZ-JmwlVEZKddb6rXRAS",
+            "enabled": true,
+            "qualifier": "FIL",
+            "name": "package.json",
+            "longName": "package.json",
+            "path": "package.json"
+        }
+    ],
+    "organizations": [
+        {
+            "key": "wenghr",
+            "name": "WengHR"
+        }
+    ],
+    "facets": []
+}
