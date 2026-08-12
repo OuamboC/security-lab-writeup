@@ -1,7 +1,7 @@
  # group_findings() lives here, only extraction/counting logic
 # This defines a function named group_findings that expects two inputs when called: 
 # filename (which file to open) and pattern (what word to search for inside it)
-def group_findings(filename, pattern):
+def group_snyk_findings(filename, pattern):
     # Opens whatever file was passed in, read-only. 
     # readlines() reads the entire file and returns it as a list, where each item in the list is one line of text from the file. 
     # So if the file has 500 lines, lines becomes a list with 500 string entries.
