@@ -1,4 +1,4 @@
-# imports group_findings.py and group_sonarcloud_findings, actually runs things
+# imports group_findings.py, group_sonarcloud_findings, group_zap_findings, group_checkov_findings actually runs things
 from group_snyk_findings import group_snyk_findings
 from report import print_report, save_report, print_vulnerability_occurrence, print_top_vulnerabilities, print_critical_findings
 from group_sonarcloud_findings import group_sonarcloud_findings
