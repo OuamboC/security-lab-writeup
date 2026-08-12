@@ -3,6 +3,7 @@ from group_snyk_findings import group_snyk_findings
 from report import print_report, save_report, print_vulnerability_occurrence, print_top_vulnerabilities, print_critical_findings
 from group_sonarcloud_findings import group_sonarcloud_findings
 from group_zap_findings import group_zap_findings
+from group_checkov_findings import group_checkov_findings
 
 snyk_results, snyk_vulnerability_occurence, snyk_top_4_vulnerabilities, snyk_critical_findings = group_snyk_findings("snyk-raw-output.txt", "Severity")
 print("----------------------------------------------------------Highest Volume Packages | Snyk Results----------------------------------------------------------")
@@ -40,3 +41,16 @@ print("----------------------------------------------------------Pattern-level O
 print_top_vulnerabilities(zap_top_4_vulnerabilities)
 print("----------------------------------------------------------Critical Severity----------------------------------------------------------")
 print_critical_findings(zap_critical_findings)
+
+print("------------------------------------------------------------------------------------------------------------------------------------------------------------------------")
+print("------------------------------------------------------------------------------------------------------------------------------------------------------------------------")
+
+checkov_results, checkov_vulnerability_occurence, checkov_top_4_vulnerabilities, checkov_critical_findings = group_checkov_findings("checkov-raw-output.txt")
+print("----------------------------------------------------------Highest Volume Files | Checkov Results----------------------------------------------------------")
+print_report(checkov_results)
+print("----------------------------------------------------------Pattern-level Observation | Vulnerability Occurence----------------------------------------------------------")
+print_vulnerability_occurrence(checkov_vulnerability_occurence)
+print("----------------------------------------------------------Pattern-level Observation | Top 4 Vulnerabilities----------------------------------------------------------")
+print_top_vulnerabilities(checkov_top_4_vulnerabilities)
+print("----------------------------------------------------------Critical Severity----------------------------------------------------------")
+print_critical_findings(checkov_critical_findings)
