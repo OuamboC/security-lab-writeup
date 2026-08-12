@@ -13,7 +13,7 @@ Configuration review with Checkov surfaced this assessment's most concerning fin
 
 I wrote a set of Python scripts to parse raw scan output automatically instead of reading hundreds of findings by eye. Each tool's output format differs, Snyk's is plain text, SonarCloud's is JSON, so each has its own parser (group_snyk_findings.py, group_sonarcloud_findings.py), but all of them return the same data shape: findings grouped by location (package or file), grouped by vulnerability type, and a separate list of Critical/Blocker-severity findings. Because the output shape is consistent, one shared formatting module (report.py) displays results from any tool without modification. This structure made it possible to catch patterns, like the ReDoS cluster above, that would be invisible reading 85+ raw lines one at a time, and to extend the analysis to new tools without rewriting the reporting logic.
 
-*(This report reflects a complete assessment across SCA, SAST, DAST, and configuration review)*
+*(This report reflects a complete assessment across SCA, SAST, DAST, and configuration review.)*
 
 ## Scope & Methodology
 
@@ -142,6 +142,23 @@ Unlike the previous three tools, Checkov has no built-in severity levels, only P
 | Non-unique FROM alias in multistage build | 1 | Dockerfile |
 
 **Assessment**: The Base64 high-entropy findings are the most urgent, unlike the other tools' findings, these point to what appear to be actual embedded secrets rather than theoretical weaknesses, and their presence in both `/src` and `/dist` copies of the same translation files suggests the secret (if real) is baked into every build artifact, not just the source. The `write-all` permissions finding, repeated across 11 of the project's workflow files, is a systemic CI/CD configuration gap: every workflow inherits broader permissions than most jobs likely need, a single shared permissions template applied project-wide would resolve this more efficiently than editing each file individually.
+
+## Findings Summary
+
+| Vulnerability | Severity | What it means | Fix |
+| :---- | :---- | :---- | :---- |
+| **SCA (Snyk)** | | | |
+| Arbitrary Code Injection — marsdb@0.6.11 | Critical | No patch available for this dependency | Replace or remove the package |
+| Uncaught Exception — multer@1.4.5-lts.2 | Critical | Part of a cluster of 8 findings (7 High, 1 Critical) on this package | Upgrade to a patched version |
+| Regular Expression Denial of Service (ReDoS) | High | Appears 8 times across 5 unrelated packages, a systemic pattern, not one bad dependency | Review regex-handling dependencies as a category before adoption |
+| **SAST (SonarCloud)** | | | |
+| Code Injection — lib/xml.ts | Blocker | Traced data flow: user input in server.ts flows through fileUpload.ts into unsafe dynamic execution | Remove dynamic code execution on user-controlled input |
+| Unpinned dependency versions in CI/CD | Medium | 9 occurrences across 4 workflow/Dockerfile configs | Pin exact dependency versions in build pipelines |
+| **DAST (OWASP ZAP)** | | | |
+| Cross-Origin-Embedder-Policy header missing | Low | Appears on 10 endpoints, consistent gap suggests missing config, not per-page issue | Set the header at the application or reverse-proxy level |
+| **Configuration Review (Checkov)** | | | |
+| Base64 High Entropy String (secrets) | Critical | 16 likely hardcoded secrets in users.yml and translation files, in both source and build output | Rotate and remove, load via environment variables or secrets manager |
+| GitHub Actions write-all permissions | Medium | 11 of 12 workflow files grant broader access than needed | Apply a shared least-privilege permissions template |
 
 ## Recommendations
 
