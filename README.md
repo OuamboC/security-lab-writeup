@@ -1,5 +1,11 @@
 # Security Assessment Report: OWASP Juice Shop
 
+> **Target:** OWASP Juice Shop, a deliberately vulnerable training application, assessed to practise a security review end to end.
+>
+> **Key results:** 1 Blocker code-injection path (`lib/xml.ts`) · 2 Critical dependency issues (`marsdb`, `multer`) · 16 potential secrets to verify · over-broad CI/CD permissions in 11 workflows.
+>
+> **My work:** ran Snyk, SonarCloud, OWASP ZAP and Checkov, wrote Python parsers to group the findings, and prioritised the fixes.
+
 ## Executive Summary
 
 The most serious finding is a Blocker-severity code injection path identified by SonarCloud, from user input in `server.ts` through `fileUpload.ts` to dynamic execution in `lib/xml.ts`.
@@ -14,8 +20,6 @@ Configuration review with Checkov flagged 16 potential hardcoded secrets (Base64
 ## The tool I created
 
 I wrote a set of Python scripts to parse raw scan output automatically instead of reading hundreds of findings by eye. Each tool's output format differs, Snyk's is plain text, SonarCloud's is JSON, so each has its own parser (group_snyk_findings.py, group_sonarcloud_findings.py), but all of them return the same data shape: findings grouped by location (package or file), grouped by vulnerability type, and a separate list of Critical/Blocker-severity findings. Because the output shape is consistent, one shared formatting module (report.py) displays results from any tool without modification. This structure made it possible to catch patterns, like the ReDoS cluster above, that would be invisible reading 85+ raw lines one at a time, and to extend the analysis to new tools without rewriting the reporting logic.
-
-*(This report reflects a complete assessment across SCA, SAST, DAST, and configuration review.)*
 
 ## Scope & Methodology
 
